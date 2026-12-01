@@ -31,6 +31,7 @@
 | App | What it is |
 |---|---|
 | [**Echo Bloom: Chain Reaction**](https://play.google.com/store/apps/details?id=com.zactonz.echobloom) | Relaxing logic puzzle: drop pearls, set off chain reactions, wake every pond. Free on Google Play. |
+| [**Bonbon Atelier Candy Sort**](https://play.google.com/store/apps/details?id=com.zactonz.bonbonatelier) | Sort colorful candies, solve 1,000 puzzles and create your own sweet atelier. Free on Google Play. |
 
 Everything published on Play is on the [developer page](https://play.google.com/store/apps/developer?id=Zactonz+Technologies).
 
